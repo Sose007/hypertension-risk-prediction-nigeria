@@ -1,5 +1,5 @@
 # hypertension-risk-prediction-nigeria
-Using data and risk factors to identify Nigerians at high risk for hypertension or its deadly complications, enabling early, targeted prevention.
+ML project to predict hypertension risk using WHO survey data
 # Predicting Hypertension Risk Using WHO NCD Survey Data (Nigeria)
 
 👨‍⚕️ By Dr. Godswill Eromosele  
